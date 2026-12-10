@@ -48,7 +48,7 @@ jobs:
           PROJECT_DIR=$(dirname "$(find . -maxdepth 3 -name "gradlew" | head -n 1)")
           cd "$PROJECT_DIR"
           chmod +x gradlew
-          ./gradlew assembleDebug --stacktrace
+          ./gradlew assembleDebug --console=plain
 
       - name: Upload Y APK
         uses: actions/upload-artifact@v4
